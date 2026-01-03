@@ -1,0 +1,19 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: black;
+}
+#myButton{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+    border-radius: 5px;
+    border-color: red;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.myLabels{
+    color: white;
+    font-size: 3em;
+}
